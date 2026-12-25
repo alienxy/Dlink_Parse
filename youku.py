@@ -21,6 +21,7 @@ class YouKu:
             "guoyu": "国语",
             "default": "默认",
             "yue": "粤语",
+            "en": "英语",
         }
 
     def get_current_showid(self):
